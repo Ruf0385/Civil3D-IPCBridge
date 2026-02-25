@@ -1,0 +1,28 @@
+# Build outputs
+bin/
+obj/
+publish/
+*.dll
+*.pdb
+*.exe
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Temp
+*.tmp
+*.temp
+
+# Data files (sample only)
+layers_and_text.json
+agent_output/
+
+# OS
+.DS_Store
+Thumbs.db
